@@ -1,0 +1,124 @@
+.box{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-content: center;
+    .container{
+        display: flex;
+        flex-direction: column;
+        background-color: black;
+        height: 600px;
+        width: 800px;
+        border: 1px solid grey;
+        .navbar{
+            display: flex;
+            height: 80px;
+            width: 800px;
+            background-color: red;
+            justify-content: center;
+            gap: 20px;
+            align-items: center;
+            a{
+                font-size: 20px;
+                color: white;
+                text-decoration: none;
+                border: 1px solid white;
+                padding: 20px;
+                background-color: black;
+            }
+        }
+        .img{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            padding: 10px;
+            img{
+                width: 300px;
+                height: 200px;
+            }
+        }
+        p{
+           color: white; 
+           font-size: 20px;  
+           text-transform: capitalize;
+           text-align: justify;
+        }
+    }
+    .hi{
+        background-color: black;
+        width: 500px;
+        height: 700px;
+        border: 1px solid grey;
+        .subnavbar{
+            display: flex;
+            flex-direction: column;
+            height: 220px;
+            width: 500px;
+            background-color: red;
+            justify-content: center;
+            gap: 20px;
+            align-items: center;
+            a{
+                font-size: 20px;
+                color: white;
+                text-decoration: none;
+                border: 1px solid white;
+                padding: 5px;
+                background-color: black;
+            }
+        }
+        .img{
+            padding: 10px;
+            text-align: center;
+            img{
+                width: 300px;
+                height: 200px;
+            }
+        }
+        p{
+           color: white; 
+           font-size: 16px;  
+           text-transform: capitalize;
+           text-align: justify;
+        }
+    }  
+    .bye{
+        background-color: black;
+        width: 300px;
+        height: 400px;
+        border: 1px solid grey;
+        .subsubnavbar{
+            display: flex;
+            flex-direction: column;
+            height: 120px;
+            width: 300px;
+            background-color: red;
+            justify-content: center;
+            gap: 10px;
+            align-items: center;
+            a{
+                font-size: 10px;
+                color: white;
+                text-decoration: none;
+                border: 1px solid white;
+                padding: 2px;
+                background-color: black;
+            }
+        }
+        .img{
+            padding: 10px;
+            text-align: center;
+            img{
+                width: 200px;
+                height: 150px;
+            }
+        }
+        p{
+           color: white; 
+           font-size: 8px;  
+           text-transform: capitalize;
+           text-align: justify;
+        }
+    }
+}
